@@ -1,0 +1,44 @@
+{
+    "AAPL": {
+        "ticker": "AAPL",
+        "rmse": 10.097422947943144,
+        "mae": 7.939545416062878,
+        "chart_path": "app/static/eval_AAPL.png"
+    },
+    "TSLA": {
+        "ticker": "TSLA",
+        "rmse": 21.003101454187217,
+        "mae": 16.132962429908016,
+        "chart_path": "app/static/eval_TSLA.png"
+    },
+    "MSFT": {
+        "ticker": "MSFT",
+        "rmse": 17.998692485301596,
+        "mae": 14.560441737021169,
+        "chart_path": "app/static/eval_MSFT.png"
+    },
+    "GOOGL": {
+        "ticker": "GOOGL",
+        "rmse": 26.718537075284782,
+        "mae": 22.43515373968309,
+        "chart_path": "app/static/eval_GOOGL.png"
+    },
+    "NVDA": {
+        "ticker": "NVDA",
+        "rmse": 10.75459322138477,
+        "mae": 8.76377184467931,
+        "chart_path": "app/static/eval_NVDA.png"
+    },
+    "META": {
+        "ticker": "META",
+        "rmse": 30.8957442919282,
+        "mae": 23.98516245195943,
+        "chart_path": "app/static/eval_META.png"
+    },
+    "AMZN": {
+        "ticker": "AMZN",
+        "rmse": 9.26805025051976,
+        "mae": 6.859718814972909,
+        "chart_path": "app/static/eval_AMZN.png"
+    }
+}
